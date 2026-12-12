@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<phpunit bootstrap="vendor/autoload.php"
+         colors="true"
+         cacheDirectory=".phpunit.cache">
+    <testsuites>
+        <testsuite name="Lab 9 Exception">
+            <directory>tests</directory>
+        </testsuite>
+    </testsuites>
+</phpunit>
